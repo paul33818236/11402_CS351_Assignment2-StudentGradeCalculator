@@ -2,8 +2,8 @@
 
 ## Student Information
 
-- Name: Tseng Paul
-- Student ID:
+- Name: 曾柏青
+- Student ID:1113337
 - Course: CS351
 - Date: 2026/05/18
 - Due Date: 2026/05/31
